@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revanti Mehndi Art</title>
+<style>
+:root{--green:#183c2c;--gold:#c99b43;--cream:#fff8ec;--ink:#2d2a24}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--cream);color:var(--ink)}
+header{background:linear-gradient(135deg,#183c2c,#315a3f);color:#fff;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-family:Georgia,serif;font-size:1.45rem;color:#f3d58b;font-weight:bold}nav a{color:#fff;text-decoration:none;margin:0 10px;font-size:.95rem}
+.hero{padding:70px 6%;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;background:radial-gradient(circle at right,#ead8b5,transparent 55%)}
+.eyebrow{color:#8b6829;letter-spacing:2px;text-transform:uppercase;font-size:.8rem;font-weight:700}
+h1{font:clamp(2.4rem,6vw,4.5rem)/1.08 Georgia,serif;color:var(--green);margin:12px 0}
+.hero p{font-size:1.1rem;line-height:1.8;max-width:540px}
+.cta{display:inline-block;background:var(--green);color:#fff;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:700;margin-top:10px}
+.art{min-height:330px;border-radius:48% 48% 18px 18px;background:linear-gradient(145deg,#d8bd8b,#f7ead0);display:flex;align-items:center;justify-content:center;border:2px solid #c99b43;position:relative;overflow:hidden}
+.art:before{content:"❧";font-size:12rem;color:#315a3f;transform:rotate(-25deg);opacity:.75}
+.art:after{content:"✦  मेहंदीची सुंदर कला  ✦";position:absolute;bottom:22px;color:#183c2c;font-weight:700;letter-spacing:1px}
+section{padding:55px 6%}.section-title{text-align:center;color:var(--green);font:2.2rem Georgia,serif;margin:0 0 10px}.sub{text-align:center;margin:0 auto 30px;max-width:600px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #eadfc9;border-radius:16px;overflow:hidden;box-shadow:0 8px 20px #183c2c0d}
+.photo{height:210px;display:flex;align-items:center;justify-content:center;font-size:4rem;color:#315a3f;background:linear-gradient(145deg,#ead9b8,#fff3dd)}
+.card h3{color:var(--green);margin:15px 16px 5px}.card p{margin:0 16px 18px;line-height:1.6}
+.about{background:#f0e5d0;text-align:center}.about p{max-width:700px;margin:15px auto;line-height:1.8}
+.contact{background:var(--green);color:#fff;text-align:center}.contact .section-title{color:#f3d58b}.contact p{line-height:1.8}.contact a{color:#f3d58b}
+footer{text-align:center;padding:20px;background:#10291e;color:#e8d8b4;font-size:.9rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:45px}.art{min-height:230px}.cards{grid-template-columns:1fr 1fr}nav a{margin:0 5px}.brand{font-size:1.2rem}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">🌿 Revanti Mehndi Art</div>
+  <nav><a href="#designs">Designs</a><a href="#about">About</a><a href="#booking">Booking</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Henna • Tradition • Art</div>
+      <h1>मेहंदीच्या कलेतून<br>सौंदर्याची नवी छटा</h1>
+      <p>Bridal, Arabic, engagement आणि all types mehndi designs साठी स्वागत आहे. तुमच्या खास दिवसाला सुंदर मेहंदीची साथ!</p>
+      <a class="cta" href="https://wa.me/918055866828?text=Namaste%20Revanti%2C%20mala%20mehndi%20booking%20karaychi%20ahe." target="_blank" rel="noopener">WhatsApp Booking करा</a>
+    </div>
+    <div class="art" aria-label="Decorative mehndi-inspired artwork"></div>
+  </section>
+  <section id="designs">
+    <h2 class="section-title">Our Mehndi Designs</h2>
+    <p class="sub">तुमच्या आवडीनुसार विविध प्रकारच्या मेहंदी डिझाइन्स.</p>
+    <div class="cards">
+      <article class="card"><div class="photo">🌺</div><h3>Bridal Mehndi</h3><p>लग्नासाठी आकर्षक आणि भरगच्च डिझाइन.</p></article>
+      <article class="card"><div class="photo">🌿</div><h3>Arabic Mehndi</h3><p>सुंदर flow आणि elegant patterns.</p></article>
+      <article class="card"><div class="photo">💍</div><h3>Engagement Mehndi</h3><p>साखरपुडा व खास समारंभांसाठी.</p></article>
+      <article class="card"><div class="photo">🪷</div><h3>Traditional Mehndi</h3><p>पारंपरिक भारतीय मेहंदीची नक्षी.</p></article>
+      <article class="card"><div class="photo">✨</div><h3>Simple Mehndi</h3><p>साधी, सुंदर आणि रोजच्या आवडीची नक्षी.</p></article>
+      <article class="card"><div class="photo">🖐️</div><h3>Guest Mehndi</h3><p>लग्न व कार्यक्रमातील पाहुण्यांसाठी.</p></article>
+    </div>
+  </section>
+  <section id="about" class="about">
+    <h2 class="section-title">About Revanti</h2>
+    <p>नमस्कार! मी रेवांती. मला मेहंदीच्या सुंदर नक्षी काढायला आवडते. Bridal पासून simple mehndi पर्यंत विविध प्रकारच्या designs साठी संपर्क करा.</p>
+    <p><strong>स्थान:</strong> Gorgawale BK, Tal. Chopda, Dist. Jalgaon</p>
+    <p><strong>Instagram:</strong> <a href="https://www.instagram.com/revanti_mehandi_art_26/" target="_blank" rel="noopener">@revanti_mehandi_art_26</a></p>
+  </section>
+  <section id="booking" class="contact">
+    <h2 class="section-title">Book Your Mehndi</h2>
+    <p>तुमच्या booking किंवा design enquiry साठी संपर्क करा.</p>
+    <p><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/918055866828">8055866828</a></p>
+    <a class="cta" style="background:#f3d58b;color:#183c2c" href="https://wa.me/918055866828?text=Namaste%2C%20mehndi%20booking%20sathi%20details%20sanga." target="_blank" rel="noopener">Message on WhatsApp</a>
+  </section>
+</main>
+<footer>© 2026 Revanti Mehndi Art • Made with 🌿 and love for henna art</footer>
+</body>
+</html>
